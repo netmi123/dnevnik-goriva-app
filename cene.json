@@ -1,13 +1,13 @@
 {
  "eurodizel": 227.0,
  "bmb95": 190.0,
- "vaziOd": "2026-12-18",
- "vaziDo": "2026-12-25",
+ "vaziOd": "2026-12-25",
+ "vaziDo": "2027-01-01",
  "premiumOd": "2026-12-18",
- "provereno": "2026-12-19",
+ "provereno": "2026-12-25",
  "prethodno": {
-  "eurodizel": 236.0,
-  "bmb95": 204.0
+  "eurodizel": 227.0,
+  "bmb95": 190.0
  },
  "pumpe": {
   "nis": {
