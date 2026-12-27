@@ -3,8 +3,8 @@
  "bmb95": 190.0,
  "vaziOd": "2026-12-25",
  "vaziDo": "2027-01-01",
- "premiumOd": "2026-12-18",
- "provereno": "2026-12-25",
+ "premiumOd": "2026-12-25",
+ "provereno": "2026-12-27",
  "prethodno": {
   "eurodizel": 227.0,
   "bmb95": 190.0
@@ -15,13 +15,13 @@
    "goriva": {
     "dizel_p": {
      "naziv": "G-Drive Diesel",
-     "cena": 242.0,
-     "pre": 247.0
+     "cena": 243.0,
+     "pre": 242.0
     },
     "bmb_p100": {
      "naziv": "G-Drive 100",
-     "cena": 213.0,
-     "pre": 218.0
+     "cena": 212.0,
+     "pre": 213.0
     }
    }
   },
@@ -30,13 +30,13 @@
    "goriva": {
     "dizel_p": {
      "naziv": "Dizel Plus",
-     "cena": 244.9,
-     "pre": 249.9
+     "cena": 243.9,
+     "pre": 244.9
     },
     "bmb_p95": {
      "naziv": "BMB 95+",
-     "cena": 222.9,
-     "pre": 227.9
+     "cena": 219.9,
+     "pre": 222.9
     }
    }
   },
@@ -46,17 +46,17 @@
     "dizel_p": {
      "naziv": "MaxxMotion Diesel",
      "cena": 244.9,
-     "pre": 249.9
+     "pre": 244.9
     },
     "bmb_p95": {
      "naziv": "MaxxMotion 95",
-     "cena": 210.9,
-     "pre": 215.9
+     "cena": 207.9,
+     "pre": 210.9
     },
     "bmb_p100": {
      "naziv": "MaxxMotion 100",
-     "cena": 224.9,
-     "pre": 229.9
+     "cena": 221.9,
+     "pre": 224.9
     }
    }
   },
@@ -65,13 +65,13 @@
    "goriva": {
     "dizel_p": {
      "naziv": "Gold Evro Dizel",
-     "cena": 243.9,
-     "pre": 248.9
+     "cena": 242.9,
+     "pre": 243.9
     },
     "bmb_p100": {
      "naziv": "BMB 100",
-     "cena": 219.9,
-     "pre": 224.9
+     "cena": 216.9,
+     "pre": 219.9
     }
    }
   },
@@ -80,13 +80,13 @@
    "goriva": {
     "dizel_p": {
      "naziv": "Dizel Gold",
-     "cena": 240.9,
-     "pre": 245.9
+     "cena": 239.9,
+     "pre": 240.9
     },
     "bmb_p100": {
      "naziv": "BMB 100",
-     "cena": 212.9,
-     "pre": 219.9
+     "cena": 209.9,
+     "pre": 212.9
     }
    }
   },
@@ -95,13 +95,13 @@
    "goriva": {
     "dizel_p": {
      "naziv": "Expert Dizel",
-     "cena": 241.9,
-     "pre": 246.9
+     "cena": 240.9,
+     "pre": 241.9
     },
     "bmb_p95": {
      "naziv": "Expert BMB",
-     "cena": 212.9,
-     "pre": 217.9
+     "cena": 209.9,
+     "pre": 212.9
     }
    }
   }
